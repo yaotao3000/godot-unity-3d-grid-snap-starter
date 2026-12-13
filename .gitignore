@@ -1,0 +1,7 @@
+.DS_Store
+godot4/.godot/
+godot4/*.tmp
+unity/Library/
+unity/Temp/
+unity/Logs/
+unity/obj/
