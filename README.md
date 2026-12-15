@@ -58,3 +58,15 @@ Remove duplicate faces. Bevel exposed edges for highlights. For a thin decorativ
 ---
 
 Crafted by Small Hours · https://small-hours-assets.vercel.app/
+
+## Small Hours 0% AI 3D & Free Indie Game Assets
+
+Explore our **100% procedural, 0% AI stylized 3D worlds** (clean 2 m modular snap grid, 2K PBR) and **15 playable browser demos**:
+
+- **Free $0 3D Starter on Fab**: [Free Sci-Fi Space Station Starter (12 Modular 3D Assets)](https://www.fab.com/listings/3a322bdc-cebf-4e52-8cbf-374d85d9b03e)
+- **Stylized 3D Worlds ($14.99–$16.99 on Fab)**: [Small Hours on Fab](https://www.fab.com/sellers/Small%20Hours) — [Medieval Dungeon & Tavern](https://small-hours-assets.vercel.app/medieval-dungeon-tavern) · [Gothic Cathedral & Manor](https://small-hours-assets.vercel.app/gothic-cathedral-manor) · [Pirate Harbor & Ships](https://small-hours-assets.vercel.app/pirate-harbor-ships) · [24 RPG Characters & Minis](https://small-hours-assets.vercel.app/rpg-characters-minis)
+- **Technical Guides**:
+  - [How to Snap 2m Modular 3D Assets in Godot 4 & Blender](https://small-hours-assets.vercel.app/guides/godot-4-modular-3d-grid-snapping)
+  - [Importing Stylized 3D Modular Kits into Unity URP (2K PBR)](https://small-hours-assets.vercel.app/guides/unity-urp-glb-fbx-import-2k-pbr)
+  - [Free 0% AI Stylized 3D Assets & Playable RPG UI Directory](https://small-hours-assets.vercel.app/guides/zero-ai-stylized-3d-game-assets-free)
+- **Playable RPG UI & Icons (itch.io)**: [15 Free Browser Demos](https://small-hours-assets.vercel.app/playground) · [5-Pack Complete RPG & UI Bundle ($19.99, Save 64%)](https://itch.io/s/236918/small-hours-complete-rpg-ui-creator-bundle-5-packs)
